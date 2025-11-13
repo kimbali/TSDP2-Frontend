@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+input {
+  display: block;
+  width: 100%;
+  height: 32px;
+  margin-bottom: 32px;
+  border-radius: 20px;
+  padding: 12px;
+}
+
+button {
+  background-color: rgb(49, 249, 69);
+  color: black;
+}
+
+.task {
+  list-style: none;
+}
+
+.task input {
+  display: inline;
+  width: 20px;
+  margin-right: 12px;
+}
